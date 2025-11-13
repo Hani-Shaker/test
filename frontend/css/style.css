@@ -1,0 +1,70 @@
+/* index style */
+.main-page{
+    position: relative;    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+.main-page .btns{
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.main-page .admin-btn{
+    position: relative;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+/* registration style */
+.registration{
+    height: 100vh;
+    position: relative;
+    padding: 20px;    
+}
+.registration-content{
+    height: 100%;
+    width: 100%;
+}
+.registration .back,
+.admin .back{
+    position: absolute;
+    top: 10px;
+    left: 0;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.registration-content form{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 15px;
+    flex-wrap: wrap;
+    border: 2px solid #000;
+    padding: 20px;
+}
+.registration-content .form-group{
+    display: flex;
+    flex: 0 0 48%;    
+    flex-direction: row-reverse;
+    align-items: center;
+    /* background-color: red; */
+    gap: 2px;
+}
+.registration-content .form-group label{
+    min-width: 100px;
+    background-color: gray;
+    text-align: center;
+}
